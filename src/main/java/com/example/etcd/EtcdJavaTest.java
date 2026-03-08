@@ -22,8 +22,8 @@ public class EtcdJavaTest {
 
         KV kvClient = client.getKVClient();
 
-        ByteSequence key = ByteSequence.from("foo1", StandardCharsets.UTF_8);
-        ByteSequence value = ByteSequence.from("bar1", StandardCharsets.UTF_8);
+        ByteSequence key = ByteSequence.from("foo/11", StandardCharsets.UTF_8);
+        ByteSequence value = ByteSequence.from("bar/111", StandardCharsets.UTF_8);
 
         // ✅ Put key and wait for completion
         PutResponse putFuture = kvClient.put(key, value).get(5, TimeUnit.SECONDS);
